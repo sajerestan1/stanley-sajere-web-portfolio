@@ -1,13 +1,7 @@
 # Stanley Sajere · Selected work
 
-A static, responsive personal portfolio with project screenshots and original project artwork and native expandable case studies. No build step, analytics, dependencies, or credentials.
+[Standalone portfolio on GitHub Pages](https://sajerestan1.github.io/stanley-sajere-web-portfolio/).
 
-## Preview
+No build tools, external fonts, ChatGPT login or API are needed. The repository contains the résumé, imagery, template previews, sample documents, and playable media. Run `python3 -m http.server 8080` to preview it locally.
 
-Place the approved `stanley-headshot.webp` and `resume.pdf` next to `index.html`. Run `python3 -m http.server 8080` from this folder, then open `http://localhost:8080/`. The portrait falls back to an illustrated monogram when the photo is unavailable, but the résumé link requires its PDF.
-
-## Publish
-
-Upload the HTML, résumé, headshot, share card, and media folder to the same directory. The preferred public URL is https://buildforge.com.ng/portfolio/stanley-sajere/. A static GitHub Pages project can publish the same files from its configured source branch or from a Pages workflow. The production URL remains canonical in both copies to avoid presenting duplicates to search engines.
-
-AcePoint Health is credited as Stanley’s solo client build. The separate demo library labels BuildForge concepts and samples clearly. Do not add estimated performance metrics, private intake records, or unapproved testimonials.
+The public school demo contains fictional data and stores changes only in the browser. Booking and quote forms are previews, not live services. Verdant Lot and Goldspan are static reproductions; the WordPress server was not migrated. AcePoint Health is credited as Stanley’s solo design and development project, with an optional external site link. Client-side search is optional; all demos are listed with JavaScript disabled.

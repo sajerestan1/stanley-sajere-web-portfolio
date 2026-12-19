@@ -1,0 +1,115 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>A shorter path to booking</title><link rel="stylesheet" href="../../assets/site.css"><link rel="stylesheet" href="../../assets/original.css"><link rel="stylesheet" href="../../assets/mobile.css"><link rel="stylesheet" href="../../assets/client-resources.css"><link rel="stylesheet" href="../../assets/booking-redesign.css"><link rel="icon" href="../../assets/mark.svg"><script src="../../assets/portfolio-demo.js" defer></script><style>.independent-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:1rem 0}.independent-nav a{font-weight:700;color:inherit}.independent-foot{padding:1.75rem 0;margin-top:3rem;border-top:1px solid #d5d9de}</style></head><body><header class="shell independent-nav"><a href="../../">Stanley Sajere</a><a href="../../#demos">All portfolio demos</a></header><main id="main">
+<section class="shell short-hero"><p class="eyebrow"><span aria-hidden="true"></span>NAVIGATION REDESIGN DEMONSTRATION</p><h1>Find the booking screen faster.</h1><p>This is a before-and-after demo for the fictional Juniper Studio. Try both routes. Compare how quickly you reach booking. In After, you can also explore services, change the design and try a sample appointment.</p></section><section class="band classes"><div class="shell"><p class="eyebrow"><span aria-hidden="true"></span>THE PROJECT</p><h2>What this example shows</h2><div class="brief-board"><article><p class="tag">THE PROBLEM</p><p>The original demo hides booking behind general links.</p></article><article><p class="tag">THE CHANGE</p><p>Put the booking action on the first screen and label it clearly.</p></article><article><p class="tag">THE MEASURE</p><p>Compare the shortest route to the appointment screen. This is a simulation, not a live booking site.</p></article></div></div></section><section class="band" id="try-booking"><div class="shell"><p class="eyebrow"><span aria-hidden="true"></span>WORK SAMPLE</p><h2>Try it here</h2><div class="flow-board booking-redesign" data-demo-route="before" data-demo-complete="false"><div class="filters booking-switch" aria-label="Select booking flow" role="group"><button type="button" class="flow-tab" aria-pressed="true" data-flow="before" aria-controls="booking-comparison">Before</button><button type="button" class="flow-tab" data-flow="after" aria-pressed="false" aria-controls="booking-comparison">After</button></div>
+<div class="booking-comparison" id="booking-comparison">
+  <div class="booking-stage-meta"><p id="flow-label" class="tag">BEFORE · HOMEPAGE</p><p class="booking-sample-tag">Fictional salon preview</p></div>
+  <div class="booking-demo-site" data-demo-theme="plum" data-demo-layout="editorial">
+    <div class="booking-legacy-only booking-legacy-nav">
+      <p class="booking-legacy-brand">Juniper Studio</p>
+      <p class="booking-legacy-links" aria-hidden="true"><span>Home</span><span>About</span><span>Services</span></p>
+    </div>
+    <div class="booking-legacy-only booking-demo-body">
+      <div class="booking-demo-copy">
+        <h3 id="flow-title" tabindex="-1">Welcome to Juniper Studio</h3>
+        <p id="flow-copy">The homepage tells you to learn more, but doesn’t mention appointments.</p>
+        <button class="booking-demo-next" id="flow-next" type="button">Learn more</button>
+      </div>
+    </div>
+    <div class="booking-refined-only">
+      <div class="booking-refined-nav">
+        <p class="booking-refined-brand">Juniper<span>.</span></p>
+        <p class="booking-refined-descriptor">UNISEX HAIR STUDIO</p>
+      </div>
+      <div class="booking-refined-tools">
+        <span id="flow-palette-label">Site colour</span>
+        <div class="booking-palette" role="group" aria-labelledby="flow-palette-label">
+          <button type="button" data-palette="plum" aria-pressed="true">Plum</button>
+          <button type="button" data-palette="sage" aria-pressed="false">Sage</button>
+          <button type="button" data-palette="ink" aria-pressed="false">Ink</button>
+        </div>
+      </div>
+      <nav class="booking-servnav" aria-label="Salon demo services">
+        <button type="button" data-demo-service="haircut" aria-controls="flow-service-haircut" aria-expanded="false">Haircuts</button>
+        <button type="button" data-demo-service="colour" aria-controls="flow-service-colour" aria-expanded="false">Colour</button>
+        <button type="button" data-demo-service="styling" aria-controls="flow-service-styling" aria-expanded="false">Styling</button>
+      </nav>
+      <div class="booking-demo-body" id="flow-home">
+        <div class="booking-demo-copy">
+          <p class="booking-hero-kicker">BARBERING, COLOUR &amp; STYLING</p>
+          <h3 id="flow-home-title" tabindex="-1">Make time for great hair.</h3>
+          <p class="booking-hero-intro">From clipper cuts to colour and styling, find a service and book your next visit.</p>
+          <button class="booking-demo-next" type="button" data-demo-book="">Book an appointment</button>
+        </div>
+        <figure class="booking-salon-photo">
+          <img src="../../assets/examples/juniper-unisex-900.webp" srcset="../../assets/examples/juniper-unisex-480.webp 480w, ../../assets/examples/juniper-unisex-900.webp 900w, ../../assets/examples/juniper-unisex-1350.webp 1350w" sizes="(max-width: 850px) calc(100vw - 64px), (max-width: 1350px) 46vw, 640px" alt="A barber trims a client’s hair while a stylist works on another client’s curls" width="900" height="600" loading="lazy" decoding="async">
+        </figure>
+      </div>
+      <div class="booking-service-detail" id="flow-service-haircut" data-service-panel="haircut" hidden>
+        <h3 id="flow-haircut-title" tabindex="-1">Haircut &amp; finish</h3>
+        <p>Clipper cuts, scissor cuts and longer styles. Includes a consultation and finish. Allow about 45 minutes.</p>
+        <button class="booking-demo-next" type="button" data-demo-book="haircut">Book a haircut</button>
+      </div>
+      <div class="booking-service-detail" id="flow-service-colour" data-service-panel="colour" hidden>
+        <h3 tabindex="-1">Colour consultation</h3>
+        <p>Talk through your current colour and the look you want. Allow about 30 minutes.</p>
+        <button class="booking-demo-next" type="button" data-demo-book="colour">Book a colour consultation</button>
+      </div>
+      <div class="booking-service-detail" id="flow-service-styling" data-service-panel="styling" hidden>
+        <h3 tabindex="-1">Blow-dry &amp; styling</h3>
+        <p>A smooth finish or loose waves. Allow about 45 minutes.</p>
+        <button class="booking-demo-next" type="button" data-demo-book="styling">Book styling</button>
+        <div class="booking-layout-tools">
+          <span id="flow-layout-label">Try a website style</span>
+          <div class="booking-layout-picks" role="group" aria-labelledby="flow-layout-label">
+            <button type="button" data-layout="editorial" aria-pressed="true">Editorial</button>
+            <button type="button" data-layout="modern" aria-pressed="false">Modern</button>
+          </div>
+          <button type="button" class="booking-text-action" id="flow-see-style">See the homepage</button>
+        </div>
+      </div>
+      <section class="booking-form-wrap" id="flow-after-booking" aria-labelledby="flow-booking-title" hidden>
+        <div class="booking-form-card">
+          <header class="booking-form-intro">
+            <span class="booking-calendar-mark" aria-hidden="true">
+              <svg viewbox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2.4"></rect><path d="M7.5 3.5v3m9-3v3m-13 3.2h17m-12 5 2.3 2.3 4.6-4.6"></path></svg>
+            </span>
+            <p class="booking-form-kicker">JUNIPER STUDIO · DEMO BOOKING</p>
+            <h3 id="flow-booking-title" tabindex="-1">You reached booking</h3>
+            <p id="flow-booking-note">Choose a service and a time to try it out. No real appointment will be made.</p>
+          </header>
+          <form id="flow-booking-form" class="booking-mini-form" aria-describedby="flow-booking-note">
+            <div class="booking-field">
+              <label for="flow-service">Service</label>
+              <select id="flow-service" required>
+                <option value="">Choose a service</option>
+                <option value="haircut">Haircut &amp; finish</option>
+                <option value="colour">Colour consultation</option>
+                <option value="styling">Blow-dry &amp; styling</option>
+              </select>
+            </div>
+            <div class="booking-field">
+              <label for="flow-time">Sample appointment time</label>
+              <select id="flow-time" required>
+                <option value="">Choose a time</option>
+                <option value="10:00">10:00</option>
+                <option value="13:30">13:30</option>
+                <option value="16:00">16:00</option>
+              </select>
+            </div>
+            <button class="booking-demo-next" type="submit">Confirm demo booking</button>
+          </form>
+          <div id="flow-booking-result" class="booking-result" role="status" aria-atomic="true" tabindex="-1" hidden>
+            <p><strong>Demo complete. No appointment was made.</strong></p>
+            <p id="flow-booking-summary"></p>
+          </div>
+          <button class="booking-text-action" type="button" id="flow-back-home">Back to the salon homepage</button>
+        </div>
+      </section>
+    </div>
+  </div>
+  <div class="booking-demo-tools">
+    <p id="flow-count" role="status" aria-live="polite" aria-atomic="true">0 steps to the booking screen.</p>
+    <button class="button light-outline" id="flow-reset" type="button">Start again</button>
+  </div>
+</div></div></div></section><div class="shell multi-action"><a class="button light-outline" href="../../#demos">Back to portfolio</a></div>
+</main>
+<footer class="shell independent-foot"><a href="../../#demos">Back to portfolio demos</a> · Sample hosted on GitHub Pages.</footer></body></html>

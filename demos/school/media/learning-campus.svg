@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 475" role="img" aria-label="Illustration of a teacher and two learners in a sunlit classroom">
+<defs>
+<linearGradient id="room" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#193a57"/><stop offset="1" stop-color="#29656d"/></linearGradient>
+<linearGradient id="light" x2="0" y2="1"><stop stop-color="#d5e9d6"/><stop offset="1" stop-color="#fcefbd"/></linearGradient>
+<linearGradient id="desk" x2="0" y2="1"><stop stop-color="#ffc98b"/><stop offset="1" stop-color="#d1805f"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="#fff" opacity=".16"/></pattern>
+</defs>
+<path fill="url(#room)" d="M0 0h760v475H0z"/>
+<path fill="url(#dots)" d="M590 0h170v215H590zM0 260h165v200H0z"/>
+<rect x="390" y="40" width="330" height="258" rx="119" fill="#86ad9d"/>
+<rect x="400" y="50" width="310" height="238" rx="109" fill="url(#light)"/>
+<circle cx="602" cy="123" r="33" fill="#ffcd80"/>
+<path d="M401 244q86-105 158-28 72-56 150-17v89H401z" fill="#9dbe99"/>
+<path d="M403 261q58-62 146-22 66-28 158-8v55H403z" fill="#739987"/>
+<path d="M546 51h8v236h-8zM401 169h309v8H401z" fill="#417468"/>
+<path d="M0 304l760-83v254H0z" fill="#11324a" opacity=".53"/>
+<rect x="47" y="63" width="265" height="155" rx="14" fill="#17344b" stroke="#68968e" stroke-width="3"/>
+<path d="M67 193h219M96 164l38-47 37 25 62-50" fill="none" stroke="#a4d1b9" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+<circle cx="235" cy="92" r="5" fill="#ffcb8e"/>
+<path d="M67 86h75M67 98h52" stroke="#94beb5" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+<path d="M698 439q-45-73-7-137 20 36 6 64 14-31 46-35-6 41-33 60 26-23 50-12-14 30-48 40z" fill="#71a58e"/>
+<path d="M672 423h65l-13 48h-37z" fill="#d57d58"/>
+<path d="M278 370q2-69 26-91 35-37 81-1 37 23 39 92z" fill="#dd875c"/>
+<path d="M334 252h34v33q-17 13-34 0z" fill="#87513c"/>
+<path d="M322 193q38-39 63 4l-2 40q-7 32-32 32-23-1-29-26z" fill="#a66a49"/>
+<path d="M321 228q-28-20-14-43 13-32 51-23 29-7 35 26l-14 16-13-12q-18 21-44 16z" fill="#132b3e"/>
+<path d="M322 226q-11-9-13 4 0 15 14 15" fill="#a66a49"/>
+<path d="M342 229h2m19 0h2m-18 18q6 5 12 0" stroke="#392b31" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M305 309l-42 52 14 13 64-40m52-30 44 43-17 15-48-27" fill="#dd875c"/>
+<path d="M95 383q4-63 34-76 41-18 74 23 22 26 20 55z" fill="#76ada6"/>
+<path d="M140 280h28v30q-14 8-28 0z" fill="#633e33"/>
+<path d="M123 247q13-32 41-25 26 7 26 32l-1 18q-3 30-29 30-26-3-31-30z" fill="#805039"/>
+<path d="M125 270q-15-9-15-31 0-21 20-29 18-18 34-2 25 0 29 20-9 13-39 15l-15 26z" fill="#142637"/>
+<circle cx="120" cy="209" r="13" fill="#142637"/>
+<path d="M159 261h2m16-2h2m-17 19q7 5 12 0" stroke="#30282d" stroke-width="2.3" fill="none" stroke-linecap="round"/>
+<path d="M145 348l37 23 50-3 3 14-64 8-42-27z" fill="#805039"/>
+<path d="M487 396q6-68 38-91 35-23 74 5 40 29 37 82z" fill="#e4b763"/>
+<path d="M551 273h31v30q-18 11-31 2z" fill="#a56443"/>
+<path d="M546 218q30-25 53 5l1 35q-9 31-32 33-23 1-31-25l-1-23z" fill="#c28456"/>
+<path d="M540 258q-19-16-14-36 5-24 25-24 14-18 33-7 26 0 26 27l-11 17q-8-15-21-19-11 21-36 22z" fill="#243641"/>
+<path d="M552 247h2m26 0h2m-19 19q5 4 12-2" stroke="#493137" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+<path d="M547 346l-43 27-39 4-2 14 58 0 40-26z" fill="#c28456"/>
+<path d="M84 389l491-22 91 35-2 20-576 11z" fill="url(#desk)"/>
+<path d="M88 419l576-17v20L89 441z" fill="#a7634d"/>
+<path d="M105 438h17v37h-17zm520-13h18v50h-18z" fill="#d58e60"/>
+<path d="M304 383l25-65h105l-18 63z" fill="#163649" stroke="#a6d2c2" stroke-width="3"/>
+<path d="M305 383h109l26 9H323z" fill="#0e263c"/>
+<path d="M376 342l12 8-18 9-11-10z" fill="#f6bf7f"/>
+<path d="M211 393l33-14 42 8-30 18z" fill="#fdf0c7"/>
+<path d="M256 405l-4-17m254 15 52-11 31 7-50 13z" fill="none" stroke="#fff4cc" stroke-width="5" stroke-linecap="round"/>
+<circle cx="42" cy="321" r="3" fill="#fac68a"/><circle cx="61" cy="303" r="5" fill="#fac68a" opacity=".65"/><circle cx="717" cy="50" r="4" fill="#fac68a"/>
+</svg>

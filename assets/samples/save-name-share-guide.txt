@@ -1,0 +1,17 @@
+Buildforge
+SAVE, NAME, AND SHARE A FILE
+Quick-start guide for beginners
+
+1. Save a copy in Documents. In your app, use Save as, or Download if the
+   document opens in a browser. Keep the existing file extension.
+2. Use a name that includes the topic, task, and a date or version. Try
+   ICT-Presentation-2026-12-12-v1.pptx instead of Presentation1.pptx.
+3. Close the file and reopen it from the folder. If it is missing, check
+   Downloads and the folder you chose in step one.
+4. Share the right version. Attach it by filename, or use a cloud link
+   for the recipient's email. Give view access unless they need to edit.
+   Don't make a private file public to solve a permissions problem.
+5. Check the recipient, filename, and permission before sending.
+
+Practice: Save a test geography presentation and reopen it from
+Documents. Suggested name: Geography-Map-Presentation-v1.pptx.

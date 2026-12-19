@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-labelledby="slide-title">
+<title id="slide-title">Fix the next step first.</title>
+<rect width="800" height="1000" fill="#101e36"/><rect x="54" y="58" width="692" height="884" rx="45" fill="#183556"/><circle cx="650" cy="708" r="95" fill="#284c73"/>
+<rect x="94" y="102" width="62" height="59" rx="15" fill="#ffab6a"/><text x="114" y="147" font-family="system-ui,sans-serif" font-size="32" fill="#101e36" font-weight="800">B</text>
+<text x="181" y="142" fill="#fff" font-family="system-ui,sans-serif" font-size="29" font-weight="750">Buildforge</text>
+<text x="629" y="213" fill="#ffab6a" font-family="system-ui,sans-serif" font-size="31" font-weight="800">03 / 03</text>
+<text x="98" y="314" fill="#fff" font-family="system-ui,sans-serif" font-size="59" font-weight="800">Fix the next</text>
+<text x="98" y="395" fill="#ffb675" font-family="system-ui,sans-serif" font-size="58" font-weight="800">step first.</text>
+<foreignObject x="100" y="432" width="560" height="129"><p xmlns="http://www.w3.org/1999/xhtml" style="font:30px/1.35 system-ui;color:#e3ecf9;margin:0">Send us your site and the task people keep asking about.</p></foreignObject>
+<rect x="275" y="597" width="250" height="267" rx="22" fill="#101e36" stroke="#f8e9dc" stroke-width="5"/><rect x="294" y="632" width="212" height="206" rx="12" fill="#f2f6fb"/>
+<text x="316" y="676" fill="#183556" font-family="system-ui,sans-serif" font-size="21" font-weight="800">BOOKING</text><rect x="315" y="705" width="172" height="9" rx="4" fill="#a8b7c8"/><rect x="315" y="728" width="112" height="8" rx="4" fill="#a8b7c8"/>
+<rect x="315" y="769" width="170" height="50" rx="10" fill="#ffab6a"/><text x="400" y="800" text-anchor="middle" fill="#101e36" font-family="system-ui,sans-serif" font-size="13" font-weight="800">CHOOSE A TIME</text>
+</svg>
